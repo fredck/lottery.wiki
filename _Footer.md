@@ -1,0 +1,1 @@
+This is the wiki footer. Go to [cksource.com](https://cksource.com/).
