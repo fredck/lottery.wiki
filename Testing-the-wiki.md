@@ -41,9 +41,11 @@ We can also mention users, like [**@fredck**](https://github.com/fredck), and te
 ```plaintext
 // A plain **code** block (no <b>formatting</b> inside)
 const code = 'block';
-```
 
-// More code, now with syntax highlighting. const highlight = true; console.log( 'Highlight is ' + highlight );
+// More code, now with syntax highlighting. 
+const highlight = true; 
+console.log( 'Highlight is ' + highlight );
+```
 
 ### **Lists**
 
